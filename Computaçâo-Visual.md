@@ -1,0 +1,1 @@
+# **Semana 1: Online - Teoria (O que é Computação Visual?)# ## Semana 1: Online - Teoria (O que é Computação Visual?)**
