@@ -9,5 +9,9 @@ Entendemos o termo "Computação visual" como uma definição mais abrangente pa
 Abrangendo os tópicos Visual Computing, Computer Graphics, Computer Vision e Image Processing, sendo:
 
 Visual computing se referindo a assuntos como visualização de dados, gráficos e colorimetria.
+
 Computer Graphics sendo modelagem 3d, shading, texturização...
-Computer vision 
+
+Computer vision abrangendo edge detection e image recognition.
+
+Image processing se referindo a transformação de imagens como aplicação de filtros, alterações de contraste...
