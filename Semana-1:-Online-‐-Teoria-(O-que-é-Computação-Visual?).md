@@ -20,4 +20,6 @@ Image processing se referindo a transformação de imagens como aplicação de f
 
 # Para a Nicole (10365577):
 Quando penso em computação visual, penso primeiramente em efeitos especiais de filmes e jogos. 
-Em segundo lugar, penso em Inteligência Artificial. Com IA e Computação Visual é possível processar imagens para treinar modelos de Machine Learning (segmentando imagens e identificando um tumor, por exemplo) e também criações de imagens (que parecem muito reais!!) com IAs pré-treinadas (aquelas imagens onde a máquina ainda não aprendeu a desenhar mãos e dedos!)
+
+Em segundo lugar, penso em Inteligência Artificial. Com IA e Computação Visual é possível processar imagens para treinar modelos de Machine Learning (segmentando imagens e identificando um tumor, por exemplo), 
+e também, criações de imagens (que parecem muito reais!!) com IAs pré-treinadas (aquelas imagens onde a máquina ainda não aprendeu a desenhar mãos e dedos!)
