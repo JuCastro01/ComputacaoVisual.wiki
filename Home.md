@@ -1,1 +1,4 @@
-Welcome to the ComputacaoVisual wiki!
+### Grupo
+
+Júlia Carvalho de Souza Castro
+Ra: 10374038
