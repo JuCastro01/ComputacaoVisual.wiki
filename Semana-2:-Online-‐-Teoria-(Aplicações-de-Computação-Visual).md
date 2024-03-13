@@ -16,11 +16,11 @@ mundo real e o giroscópio para identificar a direção do dispositivo para comp
 Escolhemos essa aplicação pois vemos potencial para muitas outras utilizações dessa tecnologia, principalmente para o campo educacional e medico por ser algo imersivo para o usuário.
 
 
-##  Processamento de Imagens
+###  Processamento de Imagens
 
 Trata-se da manipulação e edição de imagens bidimensionais e tridimensionais, incluindo ajustes como brilho, contraste, nitidez e alteração de cor. Amplamente aplicado em áreas como medicina, design gráfico e análise de dados visuais. Um exemplo de aplicação seria o Adobe Photoshop. Nessa aplicação as imagens são representadas digitalmente, com pixels que contêm informações sobre cor e intensidade luminosa. Ferramentas como Content-Aware Fill utilizam algoritmos de inteligência artificial para prever conteúdos apropriados para preenchimento da imagem mas tbm possui operações mais simples como ajuste de cor envolvem algoritmos que processam cada pixel, alterando valores de acordo com configurações específicas. Escolhemos essa aplicação por ser o exemplo mais utilizado no mundo para esse tipo de processamento e ter opções de visualização em gráficos para maior precisão nas edições.
 
-## Visão Computacional
+### Visão Computacional
 Envolvida na extração de informações de imagens e identificação/classificação de objetos onde aplica técnicas de inteligência artificial para reconhecimento de padrões. É amplamente utilizada em reconhecimento facial, sistemas de segurança e automação industrial. Um exemplo de aplicação é o Reconhecimento Óptico de Caracteres (OCR) que é usado reconhecimento Facial em Dispositivos Móveis. A aplicação funciona por meio da captura da imagem e a sua conversão em dados digitais, então algoritmos identificam pontos-chave, padrões e características únicas no rosto e criam um modelo com dados biométricos armazenados para autenticação. Escolhemos o OCR pois além dessa utilização também pode ser utilizado para escanear objetos, documentos (convertendo o texto para formato digital) e ambientes, e portanto pode ser utilizado para detecção de anomalias e auxiliar na segurança em diversos campos do mundo atual que é muito digitalizado e portanto suscetível a fraudes.
 
 
