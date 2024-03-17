@@ -18,10 +18,41 @@ Escolhemos essa aplicação, pois vemos potencial para muitas outras utilizaçõ
 
 ###  Processamento de Imagens
 
-Trata-se da manipulação e edição de imagens bidimensionais e tridimensionais, incluindo ajustes como brilho, contraste, nitidez e alteração de cor. Amplamente aplicado em áreas como medicina, design gráfico e análise de dados visuais. Um exemplo de aplicação seria o Adobe Photoshop. Nessa aplicação as imagens são representadas digitalmente, com pixels que contêm informações sobre cor e intensidade luminosa. Ferramentas como Content-Aware Fill utilizam algoritmos de inteligência artificial para prever conteúdos apropriados para preenchimento da imagem, mas tbm possui operações mais simples como ajuste de cor envolvem algoritmos que processam cada pixel, alterando valores de acordo com configurações específicas. Escolhemos essa aplicação por ser o exemplo mais utilizado no mundo para esse tipo de processamento e ter opções de visualização em gráficos para maior precisão nas edições.
+Trata-se da manipulação e edição de imagens bidimensionais e tridimensionais, incluindo ajustes como brilho, contraste, nitidez e alteração de cor. Amplamente aplicado em áreas como medicina, design gráfico e análise de dados visuais. Um exemplo de aplicação seria o Adobe Photoshop. Nessa aplicação as imagens são representadas digitalmente, com pixels que contêm informações sobre cor e intensidade luminosa. Ferramentas como Content-Aware Fill utilizam algoritmos de inteligência artificial para prever conteúdos apropriados para preenchimento da imagem, mas também possui operações mais simples como ajuste de cor envolvem algoritmos que processam cada pixel, alterando valores de acordo com configurações específicas. Escolhemos essa aplicação por ser o exemplo mais utilizado no mundo para esse tipo de processamento e ter opções de visualização em gráficos para maior precisão nas edições.
 
 ### Visão Computacional
-Envolvida na extração de informações de imagens e identificação/classificação de objetos, onde aplica técnicas de inteligência artificial para reconhecimento de padrões. É amplamente utilizada em reconhecimento facial, sistemas de segurança e automação industrial. Um exemplo de aplicação é o Reconhecimento Óptico de Caracteres (OCR) que é usado reconhecimento Facial em Dispositivos Móveis. A aplicação funciona por meio da captura da imagem e a sua conversão em dados digitais, então algoritmos identificam pontos-chave, padrões e características únicas no rosto e criam um modelo com dados biométricos armazenados para autenticação. Escolhemos o OCR, pois além dessa utilização também pode ser utilizado para escanear objetos, documentos (convertendo o texto para formato digital) e ambientes, e, portanto pode ser utilizado para detecção de anomalias e auxiliar na segurança em diversos campos do mundo atual, muito digitalizado e, portanto suscetível a fraudes.
+Envolvida na extração de informações de imagens e identificação/classificação de objetos, onde aplica técnicas de inteligência artificial para reconhecimento de padrões. É utilizada em reconhecimento facial, sistemas de segurança e automação industrial.
+Aplicação: Reconhecimento Facial em Dispositivos Móveis
+Como Funciona:
+● Captura de Imagem: Sensores de câmera captam imagens faciais, convertendo-as em dados digitais.
+● Extração de Características: Algoritmos identificam pontos-chave, padrões e características únicas no rosto.
+● Comparação Biométrica: O modelo criado é comparado com dados biométricos armazenados para autenticação.
+● Exemplo: Desbloqueio Facial no iPhone (Face ID)
+● Sensor de Profundidade: O Face ID utiliza um emissor de pontos para criar um mapa tridimensional do rosto.
+● Machine Learning: Algoritmos de aprendizado profundo ajustam-se a mudanças na aparência facial ao longo do tempo, melhorando a precisão.
+● Criptografia Segura: Dados biométricos são armazenados e processados localmente no dispositivo, mantendo a privacidade do usuário.
+
+
+
+### Tecnologia escolhida: Processamento de imagens, algoritmos de
+OCR (Reconhecimento Óptico de Caracteres)
+
+O Reconhecimento Óptico de Caracteres (OCR) é uma subárea da computação
+gráfica focada na interpretação e extração de informações de textos presentes
+em documentos, imagens ou outros meios visuais. 
+
+
+Funcionamento e Aplicações:
+Captura de Texto: O OCR utiliza algoritmos para identificar padrões de texto em documentos digitalizados, fotos ou imagens.
+Extração de Conteúdo: Uma vez identificado, o texto é convertido em formato digital, permitindo a extração de dados relevantes para análise.
+Validação Documental: Em processos de prevenção a fraudes, o OCR é aplicado para validar a autenticidade de documentos, como identidades,
+passaportes, contratos e faturas.
+Comparação e Análise: O OCR possibilita a comparação rápida entre versões digitalizadas e originais de documentos.
+Motivação:
+
+O OCR, embora seja uma tecnologia independente, integra-se à subárea de processamento de imagens. Ao converter elementos
+visuais em dados digitais, o OCR permite que algoritmos de processamento de imagens analisem e manipulem textos extraídos. Dessa forma, contribui para a detecção de anomalias visuais e verificações de autenticidade em documentos (como notas fiscais de gasto públicos), fortalecendo as medidas de segurança contra fraudes.
+
 
 
 ## Fontes
