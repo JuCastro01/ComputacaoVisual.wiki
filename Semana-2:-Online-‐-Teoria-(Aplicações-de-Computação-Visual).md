@@ -29,9 +29,9 @@ Aplicação: Reconhecimento Facial em Dispositivos Móveis
 * Extração de Características: Algoritmos identificam pontos-chave, padrões e características únicas no rosto.
 * Comparação Biométrica: O modelo criado é comparado com dados biométricos armazenados para autenticação.
 * Exemplo: Desbloqueio Facial no iPhone (Face ID)
- * Sensor de Profundidade: O Face ID utiliza um emissor de pontos para criar um mapa tridimensional do rosto.
- * Machine Learning: Algoritmos de aprendizado profundo ajustam-se a mudanças na aparência facial ao longo do tempo, melhorando a precisão.
- * Criptografia Segura: Dados biométricos são armazenados e processados localmente no dispositivo, mantendo a privacidade do usuário.
+ ** Sensor de Profundidade: O Face ID utiliza um emissor de pontos para criar um mapa tridimensional do rosto.
+ ** Machine Learning: Algoritmos de aprendizado profundo ajustam-se a mudanças na aparência facial ao longo do tempo, melhorando a precisão.
+ ** Criptografia Segura: Dados biométricos são armazenados e processados localmente no dispositivo, mantendo a privacidade do usuário.
 
 
 
@@ -41,10 +41,10 @@ O Reconhecimento Óptico de Caracteres (OCR) é uma subárea da computação gr�
 
 
 * Funcionamento e Aplicações:
- * Captura de Texto: O OCR utiliza algoritmos para identificar padrões de texto em documentos digitalizados, fotos ou imagens.
- * Extração de Conteúdo: Uma vez identificado, o texto é convertido em formato digital, permitindo a extração de dados relevantes para análise.
- * Validação Documental: Em processos de prevenção a fraudes, o OCR é aplicado para validar a autenticidade de documentos, como identidades, passaportes, contratos e faturas.
- * Comparação e Análise: O OCR possibilita a comparação rápida entre versões digitalizadas e originais de documentos.
+ ** Captura de Texto: O OCR utiliza algoritmos para identificar padrões de texto em documentos digitalizados, fotos ou imagens.
+ ** Extração de Conteúdo: Uma vez identificado, o texto é convertido em formato digital, permitindo a extração de dados relevantes para análise.
+ ** Validação Documental: Em processos de prevenção a fraudes, o OCR é aplicado para validar a autenticidade de documentos, como identidades, passaportes, contratos e faturas.
+ ** Comparação e Análise: O OCR possibilita a comparação rápida entre versões digitalizadas e originais de documentos.
 
 
 
