@@ -41,11 +41,10 @@ O Reconhecimento Óptico de Caracteres (OCR) é uma subárea da computação gr�
 
 
 * Funcionamento e Aplicações:
-* * Captura de Texto: O OCR utiliza algoritmos para identificar padrões de texto em documentos digitalizados, fotos ou imagens.
-* * Extração de Conteúdo: Uma vez identificado, o texto é convertido em formato digital, permitindo a extração de dados relevantes para análise.
-* * Validação Documental: Em processos de prevenção a fraudes, o OCR é aplicado para validar a autenticidade de documentos, como identidades,
-* * passaportes, contratos e faturas.
-* * Comparação e Análise: O OCR possibilita a comparação rápida entre versões digitalizadas e originais de documentos.
+ * Captura de Texto: O OCR utiliza algoritmos para identificar padrões de texto em documentos digitalizados, fotos ou imagens.
+ * Extração de Conteúdo: Uma vez identificado, o texto é convertido em formato digital, permitindo a extração de dados relevantes para análise.
+ * Validação Documental: Em processos de prevenção a fraudes, o OCR é aplicado para validar a autenticidade de documentos, como identidades, passaportes, contratos e faturas.
+ * Comparação e Análise: O OCR possibilita a comparação rápida entre versões digitalizadas e originais de documentos.
 
 
 
