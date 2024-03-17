@@ -29,9 +29,9 @@ Aplicação: Reconhecimento Facial em Dispositivos Móveis
 * Extração de Características: Algoritmos identificam pontos-chave, padrões e características únicas no rosto.
 * Comparação Biométrica: O modelo criado é comparado com dados biométricos armazenados para autenticação.
 * Exemplo: Desbloqueio Facial no iPhone (Face ID)
-* * Sensor de Profundidade: O Face ID utiliza um emissor de pontos para criar um mapa tridimensional do rosto.
-* * Machine Learning: Algoritmos de aprendizado profundo ajustam-se a mudanças na aparência facial ao longo do tempo, melhorando a precisão.
-* * Criptografia Segura: Dados biométricos são armazenados e processados localmente no dispositivo, mantendo a privacidade do usuário.
+ * Sensor de Profundidade: O Face ID utiliza um emissor de pontos para criar um mapa tridimensional do rosto.
+ * Machine Learning: Algoritmos de aprendizado profundo ajustam-se a mudanças na aparência facial ao longo do tempo, melhorando a precisão.
+ * Criptografia Segura: Dados biométricos são armazenados e processados localmente no dispositivo, mantendo a privacidade do usuário.
 
 
 
