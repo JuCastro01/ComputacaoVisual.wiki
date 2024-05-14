@@ -6,4 +6,4 @@ Direct3D é uma API gráfica feita pela Microsoft para o Windows. O Direct3D é 
 
 ### Pipeline:
 
-file:///home/jucastro01/Downloads/d3d11-pipeline-stages.jpg
+![](https://learn.microsoft.com/pt-br/windows/win32/direct3d11/images/d3d11-pipeline-stages.jpg)
