@@ -31,3 +31,9 @@ Shader de Pixel (Pixel Shader): Determina a cor final do pixel a ser escrita no 
 Fusão de Saída (Output-Merger): Funde vários tipos de dados de saída (valores do shader de pixel, mistura alfa, profundidade/máscara de profundidade…) para construir o resultado final.
 
 _Fonte: https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
+
+### Linguagens de shading suportadas:
+
+O Direct3D, suporta várias linguagens de shading para criar e manipular shaders usados nos estágios de processamento gráfico, sendo as principais: HLSL (High-Level Shading Language), GLSL (OpenGL Shading Language) e Assembly Shader, porém a mais utilizada e recomendada pela Microsoft é a HLSL, pois possui compatibilidade com a API DirectCompute que é a responsável pelo processamento dos shaders, ou seja as outras linguagens podem ser utilizadas, mas para um funcionamento mais eficaz a conversão para o HLSL é recomendada.
+
+
