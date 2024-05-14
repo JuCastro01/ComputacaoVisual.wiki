@@ -1,12 +1,12 @@
 # Direct3D
 
-### Descrição:
+## Descrição:
 
 Direct3D é uma API gráfica feita pela Microsoft para o Windows. O Direct3D é utilizado em aplicações de renderização tridimensional onde a performance é importante, por exemplo: video-games. Nesta API é utilizada a aceleração de hardware da placa de vídeo do computador, permitindo a aceleração de hardware da renderização 3D do pipeline.
 
 ### Pipeline:
 
-![](https://learn.microsoft.com/pt-br/windows/win32/direct3d11/images/d3d11-pipeline-stages.jpg)
+> ![](https://learn.microsoft.com/pt-br/windows/win32/direct3d11/images/d3d11-pipeline-stages.jpg)
 
 A API Microsoft Direct3D 11 define um processo para converter um grupo de vértices, texturas, buffers e estados em uma imagem na tela. Esse processo é descrito como um pipeline de renderização com vários estágios distintos. Os diferentes estágios do pipeline do Direct3D 11 são:
 
