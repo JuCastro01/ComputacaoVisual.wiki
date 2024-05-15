@@ -49,7 +49,7 @@ A imagem a seguir é a saida resultante dessa renderização:
 
 O repositório a seguir contem o código exemplificando a renderização de shaders utilizando VRS (Variable Rate Shading) que é o metodo de shading que priorisa a performance, aplicando o shading em areas em vez de aplicar pixel a pixel.
 
-[https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli](https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli)
+https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli
 
 
 
