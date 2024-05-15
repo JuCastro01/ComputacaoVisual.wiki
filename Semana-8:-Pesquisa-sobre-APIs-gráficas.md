@@ -29,10 +29,31 @@ _A API Microsoft Direct3D 11 define um processo para converter um grupo de vért
 
 * Fusão de Saída (Output-Merger): Funde vários tipos de dados de saída (valores do shader de pixel, mistura alfa, profundidade/máscara de profundidade…) para construir o resultado final.
 
-_Fonte: https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
+_Fontes: https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
 
 ## Linguagens de shading suportadas:
 
 O Direct3D, suporta várias linguagens de shading para criar e manipular shaders usados nos estágios de processamento gráfico, sendo as principais: HLSL (High-Level Shading Language), GLSL (OpenGL Shading Language) e Assembly Shader, porém a mais utilizada e recomendada pela Microsoft é a HLSL, pois possui compatibilidade com a API DirectCompute que é a responsável pelo processamento dos shaders, ou seja as outras linguagens podem ser utilizadas, mas para um funcionamento mais eficaz a conversão para o HLSL é recomendada.
 
+## Exemplo de código:
 
+O repositório a seguir contem o código exemplificando a renderização de um triangulo utilizando a API Direct3D.
+
+https://github.com/microsoft/DirectX-Graphics-Samples/tree/master/Samples/Desktop/D3D12HelloWorld/src/HelloTriangle 
+
+A imagem a seguir é a saida resultante dessa renderização:
+
+![](https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-hello-world-samples-win32/media/d3d12helloworlds.png)
+
+## Exemplo de código de shading:
+
+O repositório a seguir contem o código exemplificando a renderização de shaders utilizando VRS (Variable Rate Shading) que é o metodo de shading que priorisa a performance, aplicando o shading em areas em vez de aplicar pixel a pixel.
+
+[https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli](https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli)
+
+
+
+Fontes: 
+https://learn.microsoft.com/pt-br/windows/win32/direct3d
+https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline
+https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-hello-world-samples-win32/
