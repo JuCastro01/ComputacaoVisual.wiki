@@ -29,8 +29,6 @@ _A API Microsoft Direct3D 11 define um processo para converter um grupo de vért
 
 * Fusão de Saída (Output-Merger): Funde vários tipos de dados de saída (valores do shader de pixel, mistura alfa, profundidade/máscara de profundidade…) para construir o resultado final.
 
-_Fontes: https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
-
 ## Linguagens de shading suportadas:
 
 O Direct3D, suporta várias linguagens de shading para criar e manipular shaders usados nos estágios de processamento gráfico, sendo as principais: HLSL (High-Level Shading Language), GLSL (OpenGL Shading Language) e Assembly Shader, porém a mais utilizada e recomendada pela Microsoft é a HLSL, pois possui compatibilidade com a API DirectCompute que é a responsável pelo processamento dos shaders, ou seja as outras linguagens podem ser utilizadas, mas para um funcionamento mais eficaz a conversão para o HLSL é recomendada.
@@ -52,8 +50,7 @@ O repositório a seguir contem o código exemplificando a renderização de shad
 https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli
 
 
-
-Fontes: 
-https://learn.microsoft.com/pt-br/windows/win32/direct3d
-https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline
-https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-hello-world-samples-win32/
+_Fontes: _
+_https://learn.microsoft.com/pt-br/windows/win32/direct3d_
+_https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
+_https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-hello-world-samples-win32/_
