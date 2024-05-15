@@ -50,8 +50,10 @@ O repositório a seguir contem o código exemplificando a renderização de shad
 https://github.com/microsoft/DirectX-Graphics-Samples/blob/master/Samples/Desktop/D3D12VariableRateShading/src/Common.hlsli
 
 
-_Fontes: _
+_Fontes:_
 
 _https://learn.microsoft.com/pt-br/windows/win32/direct3d_
+
 _https://learn.microsoft.com/pt-br/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline_
+
 _https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-hello-world-samples-win32/_
