@@ -10,3 +10,6 @@ Para desenhar usaremos os vértices definidos em um espaço 3d e então é preci
 Referencias:
 https://www.inf.pucrs.br/~pinho/CG/Aulas/OpenGL/Basico3D/OpenGL3D.html
 https://www.khronos.org/opengl/wiki/Viewing_and_Transformations
+
+Júlia Carvalho de Souza Castro - 10374038
+Nicole Martins dos Santos - 10365577
