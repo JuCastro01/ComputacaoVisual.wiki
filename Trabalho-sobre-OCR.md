@@ -1,0 +1,1 @@
+https://github.com/JuCastro01/ComputacaoVisual/blob/main/Por_dentro_do_algoritmo_Tesseract_OCR.ipynb
